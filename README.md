@@ -17,7 +17,6 @@
 ```
 
 **CS student. Bot builder. Electron tinkerer.**  
-*insert generic i do stuff.*
 
 ![](https://img.shields.io/badge/-Computer%20Science-D94A3D?style=for-the-badge&labelColor=1a1a1a)
 
@@ -31,8 +30,7 @@
 ─────────────────────────────────────────────────────
                                                     
    ◉  Electron.js desktop apps                      
-   ◉  Fun little AI bots that do dumb smart things  
-   ◉  Whatever sounds interesting that week         
+   ◉  Fun little AI bots that do dumb smart things         
                                                      
 ─────────────────────────────────────────────────────
 ```
@@ -52,17 +50,7 @@
 ---
 
 ```
-◉ CURRENTLY ◉
-```
 
-```
-─────────────────────────────────────────────────────
-                                                    
-    ◉  Writing code                                  
-    ◉  Breaking things to understand them            
-    ◉  Training bots with questionable logic         
-                                                    
-─────────────────────────────────────────────────────
 ```
 
 ---
