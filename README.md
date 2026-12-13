@@ -47,13 +47,6 @@
 ![Node.js](https://img.shields.io/badge/Node.js-D94A3D?style=for-the-badge&logo=nodedotjs&logoColor=EFEAE0&labelColor=1a1a1a)
 ![Electron](https://img.shields.io/badge/Electron-D94A3D?style=for-the-badge&logo=electron&logoColor=EFEAE0&labelColor=1a1a1a)
 
----
-
-```
-
-```
-
----
 
 [![GitHub](https://img.shields.io/badge/github-D94A3D?style=for-the-badge&logo=github&logoColor=EFEAE0&labelColor=1a1a1a)](https://github.com/riyathomasm)
 
